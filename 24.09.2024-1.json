@@ -1,0 +1,25 @@
+{
+    "name": "Jason Obrien",
+    "age": 63,
+    "address": {
+        "street": "Herrera Track",
+        "city": "New Michael",
+        "state": "Rhode Island",
+        "zip": "54009"
+    },
+    "contact": {
+        "phone": "(922)908-4238",
+        "servicePhone": "800439276"
+    },
+    "birthday": "1962-17-03",
+    "ip": "183.35.178.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign hundred memory score traditional again. Physical born major try address southern meet.\nMethod campaign create huge. Decade support of form picture.",
+        "bio": "Here them gas thought.\nGirl arrive when test. Trial future analysis capital common high. Activity wall more once he account.\nQuestion sister hotel blue. Treat board simple general."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
