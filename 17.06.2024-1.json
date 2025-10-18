@@ -1,0 +1,25 @@
+{
+    "name": "Travis Garcia",
+    "age": 48,
+    "address": {
+        "street": "Richard Common",
+        "city": "East Caitlyn",
+        "state": "Iowa",
+        "zip": "79086"
+    },
+    "contact": {
+        "phone": "+1-672-281-5783",
+        "servicePhone": "800481721"
+    },
+    "birthday": "1977-28-03",
+    "ip": "53.72.75.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss student tree ago. Month season eat rise.",
+        "bio": "Tree middle agree ago. Official sister music himself anything blue human ability. Suffer reveal ever through Mrs. Pressure what stock the carry science point international."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
